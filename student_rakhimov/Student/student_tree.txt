@@ -1,0 +1,8 @@
+Структура папок тома Windows 10
+Серийный номер тома: 6E6A-089B
+C:.
+│   dir.txt
+│   
+└───Student
+        student_free.txt
+        
